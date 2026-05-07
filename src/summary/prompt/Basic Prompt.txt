@@ -1,0 +1,13 @@
+# ROLE
+{{ domain_role }}
+
+{% if improvement_context %}
+{{ improvement_context }}
+{% endif %}
+
+# TASK
+{{ domain_task }}
+Synthesize multiple source reports into a single, high-fidelity, highly informative {{ domain_format }}.
+
+SOURCES:
+{{ sources }}
